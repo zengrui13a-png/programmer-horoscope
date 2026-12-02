@@ -8,7 +8,7 @@ A one-line programmer horoscope for make.fun's "Funniest One-Line Programmer Hor
 
 The line it writes:
 
-> The stars warn: on Wednesday, a junior will ask why the code works, and you will realise nobody knows.
+> A full moon rises over your on-call shift: you will fix the outage in four minutes, and spend four hours explaining it in the postmortem.
 
 ## Run it
 

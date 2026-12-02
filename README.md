@@ -8,7 +8,7 @@ A one-line programmer horoscope for make.fun's "Funniest One-Line Programmer Hor
 
 The line it writes:
 
-> A full moon rises over your on-call shift: you will fix the outage in four minutes, and spend four hours explaining it in the postmortem.
+> A full moon rises over your on-call shift: you will fix the outage in four minutes, and spend four hours explaining it to people who slept through it.
 
 ## Run it
 

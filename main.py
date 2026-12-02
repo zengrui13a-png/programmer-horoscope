@@ -15,6 +15,7 @@ With no MAKEFUN_ENV_URL set (a local run) it just writes the entry and
 exits 0. Standard library only: nothing in this repository needs the
 network, a package install, or any file outside the repository.
 """
+
 import json
 import os
 import sys

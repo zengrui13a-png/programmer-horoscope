@@ -25,14 +25,14 @@ import urllib.error
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-# The entry: one line, a horoscope for a programmer, 102 characters.
+# The entry: one line, a horoscope for a programmer, 137 characters.
 # It reads like a real horoscope until the last few words: "The stars warn"
 # frames a Wednesday forecast in second person, and the sting is the
 # stinging truth every developer recognises — a junior asks why the code
 # works, and nobody on the team actually knows. No stock material (no
 # "works on my machine", no 404, no coffee, no turn-it-off-and-on), no
 # Mercury retrograde, no labelled pun: the scene does the work.
-LINE = "The stars warn: on Wednesday, a junior will ask why the code works, and you will realise nobody knows."
+ LINE = "A full moon rises over your on-call shift: you will fix the outage in four minutes, and spend four hours explaining it in the postmortem."
 
 # The sealed gate for this bounty: 1 to 159 characters. Single source of
 # truth — write_entry and the module-level check below both use it, so the

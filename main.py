@@ -25,15 +25,15 @@ import urllib.error
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-# The entry: one line, a horoscope for a programmer, 137 characters.
+# The entry: one line, a horoscope for a programmer, 150 characters.
 # It reads like a real horoscope until the last few words: "A full moon
 # rises over your on-call shift" frames a forecast in second person, and
 # the sting is the sharp contrast every on-call developer recognises — you
-# fix the outage in four minutes, then spend four hours explaining it in
-# the postmortem. No stock material (no "works on my machine", no 404, no
-# coffee, no turn-it-off-and-on), no Mercury retrograde, no labelled pun:
-# the contrast does the work.
-LINE = "A full moon rises over your on-call shift: you will fix the outage in four minutes, and spend four hours explaining it in the postmortem."
+# fix the outage in four minutes, then spend four hours explaining it to
+# people who slept through it. No stock material (no "works on my
+# machine", no 404, no coffee, no turn-it-off-and-on), no Mercury
+# retrograde, no labelled pun: the contrast does the work.
+LINE = "A full moon rises over your on-call shift: you will fix the outage in four minutes, and spend four hours explaining it to people who slept through it."
 
 # The sealed gate for this bounty: 1 to 159 characters. Single source of
 # truth — write_entry and the module-level check below both use it, so the

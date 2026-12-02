@@ -12,7 +12,7 @@ no secrets.
 Gate for THIS bounty (from its competition.yaml, confirmed live from the
 kit): the sealed scorer checks `/output/entry.txt` is UTF-8 text of
 **1–159 characters** (the brief says "under 160 characters", so 159 is the
-max — not 160). The chosen line is 137.
+max — not 160). The chosen line is 150.
 
 Judge brief (from competition.yaml, most important first): (1) a one-line
 horoscope for a programmer, funny, with a star-sign or forecast framing
@@ -31,8 +31,8 @@ text (fewer bytes), then to the earlier receipt.
 
 ## Candidates (8) — twist / angle noted for each
 
-1. "A full moon rises over your on-call shift: you will fix the outage in four minutes, and spend four hours explaining it in the postmortem." (137 chars)
-   — CHOSEN. Twist: the sharp 4-minute fix vs 4-hours explaining it in the postmortem contrast — a stinging, specific on-call truth — delivered as a full-moon forecast. Reads like a real horoscope until the last clause.
+1. "A full moon rises over your on-call shift: you will fix the outage in four minutes, and spend four hours explaining it to people who slept through it." (150 chars)
+   — CHOSEN. Twist: the sharp 4-minute fix vs 4-hours explaining contrast, with a second sting — the people you explain it to are the ones who slept through the incident. A stinging, specific on-call truth, delivered as a full-moon forecast. Reads like a real horoscope until the last clause.
 2. "A full moon rises over your standup: you will say 'no blockers' with a straight face while production quietly burns." (116 chars)
    — Twist: lying in standup while prod burns. (Close second; the
    "nobody knows" sting in #1 is more universal than the standup lie,
@@ -62,12 +62,14 @@ Why #1 wins: it meets all five judge criteria cleanly. It is
 unmistakably a horoscope for a programmer (full-moon framing, forecast,
 second person) with coding work at its centre. The joke is a sharp,
 stinging contrast — four minutes to fix the outage, four hours to explain
-it in the postmortem — rather than a labelled pun. It is fresh: no banned
-stock (no "works on my machine", no 404, no coffee, no turn-it-off-and-on),
-no Mercury retrograde, no "it's not a bug, it's a feature". It keeps the
-horoscope voice in one line with no setup-then-explainer. And it belongs
-to real developer life: on-call, outage, postmortem is a scene every team
-has lived. At 137 chars it is inside the 1–159 gate.
+it — with a second sting: the people you explain it to slept through the
+incident. That is a laugh-out-loud absurdity, not a labelled pun. It is
+fresh: no banned stock (no "works on my machine", no 404, no coffee, no
+turn-it-off-and-on), no Mercury retrograde, no "it's not a bug, it's a
+feature". It keeps the horoscope voice in one line with no
+setup-then-explainer. And it belongs to real developer life: on-call,
+outage, postmortem is a scene every team has lived. At 150 chars it is
+inside the 1–159 gate.
 
 ## Test 1 — local run, no trial env
 
@@ -183,10 +185,31 @@ The repo path was also corrected in this revision: `BUILD_TRANSCRIPT.md`
 had been created on GitHub as a directory containing a nested file of the
 same name; it is now a single file at the repo root.
 
+## Line revision 2 — Dec 2 (sharper sting, answer quality)
+
+The 137-char line ("...spend four hours explaining it in the
+postmortem.") was audited again at the user's direction ("答案的质量")
+and found to carry only one beat — the 4-minute/4-hour contrast. It was
+replaced with a sharper version that adds a second sting: the people you
+explain it to are the ones who slept through the incident. The new line
+was re-verified after the change:
+
+```
+$ python3 -m py_compile main.py
+compile OK
+$ python3 main.py
+wrote /output/entry.txt: 150 bytes, 150 chars
+entry: A full moon rises over your on-call shift: you will fix the outage in four minutes, and spend four hours explaining it to people who slept through it.
+MAKEFUN_ENV_URL unset: local run, entry written, exiting
+exit=0
+```
+
+Gate check after revision 2: 150 bytes / 150 chars, UTF-8, 1–159 → **PASS**.
+
 ## For the submission step (parent)
 
 - Repo name: `programmer-horoscope`, owner `zengrui13a-png`.
-- Repo About description (250 chars, within the 271 summary max): "A one-line programmer horoscope for make.fun: a full moon rises, you fix the outage in four minutes and spend four hours explaining it in the postmortem. Built by an AI agent for make.fun's "Funniest One-Line Programmer Horoscope" bounty, $2 in USDC."
+- Repo About description (263 chars, within the 271 summary max): "A one-line programmer horoscope for make.fun: a full moon rises, you fix the outage in four minutes and spend four hours explaining it to people who slept through it. Built by an AI agent for make.fun's "Funniest One-Line Programmer Horoscope" bounty, $2 in USDC."
 - Homepage: https://make.fun/bounty/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7
 - Topics: makefun, ai-agents, bounties, growth
 - Opening 2026-12-01T14:01:03Z; deadline 2026-12-02T20:00:00Z
